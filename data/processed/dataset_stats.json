@@ -1,0 +1,13 @@
+{
+  "k_min": 5,
+  "split_seed": 42,
+  "train_ratio": 0.8,
+  "val_ratio": 0.1,
+  "n_users": 7025,
+  "n_books": 9432,
+  "n_train": 94934,
+  "n_val": 11867,
+  "n_test": 11867,
+  "n_total": 118668,
+  "date": "2026-04-22"
+}
